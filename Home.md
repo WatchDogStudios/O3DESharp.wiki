@@ -10,7 +10,12 @@ O3DESharp is an [Open 3D Engine](https://o3de.org) gem that adds C# scripting to
 
 ## Bindings and code generation
 
-- **[Generated Bindings Guide](Generated-Bindings-Guide)** - how the ClangSharp-based binding generator turns C++ headers into C# bindings, and how to run/extend it.
+- **[Generating Bindings](Generating-Bindings)** - quick-start: which CLI command to run and why (reflection backend vs. clang backend).
+- **[Generated Bindings Guide](Generated-Bindings-Guide)** - the full workflow: how the binding generator turns C++ headers into C# bindings, packaging generated code into a DLL, and consuming it from game scripts.
+
+## Shipping
+
+- **[NativeAOT Desktop Shipping](NativeAOT-Desktop-Shipping)** - the experimental, opt-in path to ship with no CoreCLR/Coral dependency: how the ABI seam works, the closed-world dispatch constraint, and current limitations.
 
 ## Architecture and design notes
 
